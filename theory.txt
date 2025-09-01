@@ -1,0 +1,28 @@
+INTRODUCTION PANDAS 
+
+Pandas is defined as a open-source library that provides high performance data manipulation in python.
+It is devolped by WES MCKINNEY IN 2008.
+We say that 80% of data analysis is spent on the data cleaning and preparing data. 
+To get a handle o the problem, this Pandas focuses on a small, but important aspect of data manipulation and data cleaning. 
+pandas is built on top of the Numpy package, means Numpy is required for operating the pandas.
+
+
+DATA STRUCTURE 
+
+Two types of data structure: 
+<i> SERIES: It is one dimentional labeled array capable of holding any data type (integer, string, floating point numbers,
+            Python objects, etc.) The axis are collectively referred to as the index.  
+<ii> DATA FRAME: It is two dimentional labeled data structure with columnsof potentially different types. You can think of 
+                it like a spreadsheet or SQL table or a Series of Object. 
+
+
+SERIES OF DATA STRUCTURE 
+
+pandas.series (data, index, dtype, copy)
+DATA: Data takes varios form like ndarray, list, constant, dictionary etc.
+INDEX: It is unique and hashable for easy identification.
+DTYPE: It is for datatype.
+COPY: Copy data, default is False.
+A Series can be created using various input like: Array, Dict, Scalar or Constant value etc.
+
+
